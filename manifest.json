@@ -1,0 +1,44 @@
+{
+  "name": "GBY-2.5D",
+  "identifier": "local.gby.sketch.projection25d",
+  "description": "可调整厚度、方向、旋转和角度的等轴测投影。选中已生成的投影组可原位更新。",
+  "version": "0.2.6",
+  "icon": "icon.png",
+  "author": "GBY",
+  "commands": [
+    {
+      "identifier": "iso.open",
+      "name": "等轴测侧栏",
+      "handler": "onRun",
+      "script": "main.js"
+    },
+    {
+      "identifier": "iso.top",
+      "name": "顶面 · 30° 副本",
+      "handler": "onTop",
+      "script": "main.js"
+    },
+    {
+      "identifier": "iso.left",
+      "name": "左面 · 30° 副本",
+      "handler": "onLeft",
+      "script": "main.js"
+    },
+    {
+      "identifier": "iso.right",
+      "name": "右面 · 30° 副本",
+      "handler": "onRight",
+      "script": "main.js"
+    }
+  ],
+  "menu": {
+    "title": "GBY-2.5D",
+    "items": [
+      "iso.open",
+      "-",
+      "iso.top",
+      "iso.left",
+      "iso.right"
+    ]
+  }
+}
