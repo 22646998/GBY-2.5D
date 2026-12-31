@@ -2,7 +2,7 @@
 
 选中图层或编组，调整角度和厚度。
 
-**[下载 GBY-2.5D v0.2.6（ZIP）](https://github.com/22646998/GBY-2.5D/raw/refs/heads/main/GBY-2.5D-0.2.6.zip)**　·　适用于 macOS 上的 Sketch
+**[下载 GBY-2.5D v0.2.6（ZIP）](https://github.com/22646998/GBY-2.5D/releases/download/v0.2.6/GBY-2.5D-0.2.6.zip)**　·　适用于 macOS 上的 Sketch
 
 ![GBY-2.5D v0.2.6 的等轴测投影面板与示例](preview.png)
 
