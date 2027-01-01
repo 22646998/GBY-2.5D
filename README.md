@@ -2,9 +2,9 @@
 
 选中图层或编组，调整角度和厚度。
 
-**[下载 GBY-2.5D v0.2.7（ZIP）](https://github.com/22646998/GBY-2.5D/releases/download/v0.2.7/GBY-2.5D-0.2.7.zip)**　·　适用于 macOS 上的 Sketch
+**[下载 GBY-2.5D v0.2.8（ZIP）](https://github.com/22646998/GBY-2.5D/releases/download/v0.2.8/GBY-2.5D-0.2.8.zip)**　·　适用于 macOS 上的 Sketch
 
-![GBY-2.5D v0.2.7 · 等轴测投影面板与示例](preview.png)
+![GBY-2.5D v0.2.8 · 等轴测投影面板与示例](preview.png)
 
 **支持二次编辑。** 选中由插件生成的投影组，即可在侧栏重新调整投影面、角度和厚度。修改后点击「更新投影」，保留当前摆放位置。
 
@@ -14,9 +14,11 @@
 2. 双击 `GBY-2.5D.sketchplugin`，在 Sketch 中确认安装。
 3. 打开 Sketch 的「插件」菜单，选择「GBY-2.5D」中的「等轴测侧栏」。
 
+选择「插件 → GBY-2.5D → 关闭面板」可关闭这个插件的面板。双箭头可收起面板，其他插件和设计稿保持打开。
+
 ## 版本更新
 
-从 v0.2.7 起，Sketch 会根据[版本信息](appcast.json)检查更新，并在有新版时提示安装。使用早期版本的用户，请先手动安装一次本页的 ZIP。
+从 v0.2.8 起，Sketch 会根据[版本信息](appcast.json)检查更新，并在有新版时提示安装。使用早期版本的用户，请先手动安装一次本页的 ZIP。
 
 ## 使用
 
@@ -36,6 +38,6 @@
 python3 build.py
 ```
 
-生成的安装包位于 `dist/GBY-2.5D-0.2.7.zip`。
+生成的安装包位于 `dist/GBY-2.5D-0.2.8.zip`。
 
 构建时还会生成 dist/appcast.json。发布新版时，先将 ZIP 上传到对应的 GitHub Release，再用构建生成的 JSON 更新仓库根目录的 appcast.json。如果在自己的仓库发布，请同时修改 manifest.json 中的 homepage 和 appcast 地址。
