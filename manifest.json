@@ -2,7 +2,7 @@
   "name": "GBY-2.5D",
   "identifier": "local.gby.sketch.projection25d",
   "description": "可调整厚度、方向、旋转和角度的等轴测投影。选中已生成的投影组可原位更新。",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "icon": "icon.png",
   "author": "GBY",
   "commands": [
@@ -40,5 +40,7 @@
       "iso.left",
       "iso.right"
     ]
-  }
+  },
+  "appcast": "https://raw.githubusercontent.com/22646998/GBY-2.5D/main/appcast.json",
+  "homepage": "https://github.com/22646998/GBY-2.5D"
 }
